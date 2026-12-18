@@ -1,0 +1,17 @@
+{
+  "name": "fin-3statement-financial-model",
+  "displayName": "Xây dựng Mô hình tài chính 3 báo cáo liên kết (3-Statement Model)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/fin-3statement-financial-model",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xây dựng Mô hình tài chính 3 báo cáo liên kết (3-Statement Model) - Xây dựng mô hình tài chính chuẩn mực liên kết động giữa 3 báo cáo: Kết quả kinh doanh (P&L) | AI Skill Tài chính DN",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill fin-3statement-financial-model cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho fin-3statement-financial-model"
+  ]
+}
